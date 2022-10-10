@@ -15,7 +15,8 @@ Promises are objects which are used to perform asynchronous operations. In other
 
 
 ## How to Create Promise
-1. Use a constructor to create a Promise object:  
+1. Use a constructor to create a Promise object:
+# t  
 const myPromise = new Promise(); 
 2. It takes two parameters, one for success (resolve) and one for fail (reject):
     	const myPromise = new Promise((resolve, reject) => {  
